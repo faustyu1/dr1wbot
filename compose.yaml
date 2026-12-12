@@ -1,7 +1,6 @@
 services:
   bot:
-    build: .
-    image: dr1wbot
+    image: ghcr.io/faustyu1/dr1wbot:latest
     container_name: dr1wbot
     env_file: .env
     restart: unless-stopped
